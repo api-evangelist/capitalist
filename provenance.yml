@@ -5,12 +5,21 @@ artifacts:
   agentic-access/capitalist-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/capitalist-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   asyncapi/capitalist-webhooks.yml:
     method: searched
     evidence: declared in the artifact
   authentication/capitalist-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/capitalist-capitalist-payments-api-api.opencollection.json:
     method: derived
     evidence: openapi/capitalist-capitalist-payments-api-api
@@ -32,6 +41,9 @@ artifacts:
   data-model/capitalist-data-model.yml:
     method: derived
     evidence: declared in the artifact
+  eligibility/capitalist-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/capitalist-problem-types.yml:
     method: searched
     evidence: declared in the artifact
@@ -50,10 +62,13 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -119,6 +134,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/capitalist-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -163,6 +181,9 @@ artifacts:
   plans/capitalist-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/capitalist-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/capitalist-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -183,6 +204,9 @@ artifacts:
     evidence: declared in the artifact
   skills/capitalist-treasury-exchange.md:
     method: generated
+    evidence: declared in the artifact
+  terms/capitalist-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/capitalist-api-robots.txt:
     method: unknown
